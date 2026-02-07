@@ -1,0 +1,153 @@
+/* Cấu hình chung */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background-color: #fdfaf0; /* Nền kem ấm áp */
+    color: #4b2c20; /* Chữ màu Nâu cà phê đậm thay cho màu đen */
+    line-height: 1.7;
+}
+
+/* ===== THANH MENU (NAVBAR) ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+    background: #ffffff;
+    box-shadow: 0 2px 15px rgba(75, 44, 32, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo { font-weight: bold; color: #d35400; font-size: 1.4rem; }
+.menu { display: flex; list-style: none; gap: 20px; }
+.menu a { 
+    text-decoration: none; 
+    color: #795548; /* Nâu gỗ */
+    font-weight: 600;
+    transition: 0.3s;
+}
+.menu a:hover { color: #d35400; }
+
+.auth-btns button {
+    padding: 8px 18px;
+    border: 2px solid #d35400;
+    background: transparent;
+    color: #d35400;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.auth-btns button:hover {
+    background: #d35400;
+    color: #fff;
+}
+
+/* ===== PHẦN ĐẦU TRANG (HERO) ===== */
+.hero {
+    height: 400px;
+    background: url('https://i.postimg.cc/nc66p2dH/chua-som-rom.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-overlay {
+    text-align: center;
+    color: white;
+    background: rgba(75, 44, 32, 0.4); /* Lớp phủ nâu mờ */
+    padding: 30px;
+    border-radius: 15px;
+}
+.hero h1 { font-size: 3rem; margin: 0; text-shadow: 2px 2px 10px rgba(0,0,0,0.3); }
+
+/* ===== KHUNG NỘI DUNG (BLOCK/CARD) ===== */
+.container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+
+.block {
+    background: #ffffff;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    border-left: 8px solid #d35400; /* Điểm nhấn viền cam bên trái */
+    box-shadow: 0 8px 25px rgba(75, 44, 32, 0.05);
+    transition: 0.3s;
+}
+.block:hover {
+    transform: translateY(-5px); /* Hiệu ứng nổi lên khi di chuột */
+    box-shadow: 0 12px 35px rgba(75, 44, 32, 0.1);
+}
+
+.block h2 { color: #d35400; margin-top: 0; }
+.highlight { 
+    background: #fff3e0; 
+    color: #d35400; 
+    padding: 2px 6px; 
+    border-radius: 4px; 
+    font-weight: bold; 
+}
+
+/* Danh sách */
+.style-list { color: #5d4037; padding-left: 20px; }
+.style-list li { margin-bottom: 10px; }
+
+/* ===== HÌNH ẢNH ===== */
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+    border: 4px solid #fdfaf0;
+}
+
+/* ===== CHÂN TRANG ===== */
+.footer {
+    background: #3e2723; /* Nâu đất đậm */
+    color: #efebe9;
+    text-align: center;
+    padding: 30px;
+}
+
+/* ===== CỬA SỔ MODAL ===== */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(62, 39, 35, 0.8);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+.modal-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+}
+.modal-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #d7ccc8;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.btn-action {
+    width: 100%;
+    padding: 12px;
+    background: #d35400;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.close-text { 
+    margin-top: 15px; 
+    color: #8d6e63; 
+    cursor: pointer; 
+    text-decoration: underline; 
+    font-size: 0.9rem;
+}

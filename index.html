@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sóc Trăng Quê Tôi - Giai điệu quê hương</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">♪ Sóc Trăng Quê Tôi</div>
+        <ul class="menu">
+            <li><a href="#hinhanh">Hình ảnh</a></li>
+            <li><a href="#gioithieu">Bài hát</a></li>
+            <li><a href="#tacgia">Tác giả</a></li>
+            <li><a href="#phongcach">Phong cách</a></li>
+        </ul>
+        <div class="auth-btns">
+            <button onclick="openLogin()">Đăng nhập</button>
+            <button onclick="openRegister()">Đăng ký</button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-overlay">
+            <h1>Sóc Trăng Quê Tôi</h1>
+            <p>Vẻ đẹp văn hóa & âm nhạc miền Tây sông nước</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="hinhanh" class="block">
+            <h2>Hình ảnh Sóc Trăng</h2>
+            <p>Những hình ảnh về Sóc Trăng là <span class="highlight">biểu tượng văn hóa</span> đặc trưng của vùng đất đa dân tộc Kinh – Khmer – Hoa. Từ những ngôi chùa cổ kính đến những lễ hội rộn ràng.</p>
+            <div class="gallery">
+                <img src="https://nhachay.mrmai.net/cover_large/1316839727.jpg" alt="Chùa Sóc Trăng">
+            </div>
+        </section>
+
+        <section id="gioithieu" class="block">
+            <h2>Bài hát "Sóc Trăng Quê Tôi"</h2>
+            <p>Đây là một ca khúc <span class="highlight">trữ tình sâu lắng</span>, mang đậm hơi thở của vùng đất Nam Bộ hiền hòa. Từng giai điệu vang lên như đưa người nghe về với cánh đồng lúa chín vàng và dòng sông hậu yên bình.</p>
+        </section>
+
+        <section id="tacgia" class="block">
+            <h2>Về Tác giả</h2>
+            <p>Tác giả bài hát là người có <span class="highlight">tình yêu sâu sắc</span> với quê hương. Những sáng tác của ông xuất phát từ cảm xúc chân thật, âm nhạc là phương tiện để lưu giữ ký ức và giá trị tinh thần của người dân miền Tây.</p>
+        </section>
+
+        <section id="phongcach" class="block">
+            <h2>Phong cách & Giá trị</h2>
+            <ul class="style-list">
+                <li>Âm hưởng dân ca Nam Bộ nhẹ nhàng, sâu lắng.</li>
+                <li>Ca từ mộc mạc, gần gũi với đời sống.</li>
+                <li>Sợi dây kết nối tình quê hương da diết.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Thực hiện bởi: <strong>Minh Tiến & Nguyệt Anh</strong> (12A4 - THPT Hoàng Diệu)</p>
+    </footer>
+
+    <div class="modal" id="loginModal">
+        <div class="modal-box">
+            <h3>Đăng nhập</h3>
+            <input type="text" placeholder="Tên đăng nhập">
+            <input type="password" placeholder="Mật khẩu">
+            <button class="btn-action" onclick="closeModal()">Vào hệ thống</button>
+            <p class="close-text" onclick="closeModal()">Đóng</p>
+        </div>
+    </div>
+
+    <div class="modal" id="registerModal">
+        <div class="modal-box">
+            <h3>Đăng ký</h3>
+            <input type="text" placeholder="Tên tài khoản">
+            <input type="password" placeholder="Mật khẩu">
+            <input type="password" placeholder="Nhập lại mật khẩu">
+            <button class="btn-action" onclick="closeModal()">Đăng ký ngay</button>
+            <p class="close-text" onclick="closeModal()">Hủy bỏ</p>
+        </div>
+    </div>
+
+    <script>
+        function openLogin() { document.getElementById("loginModal").style.display = "flex"; }
+        function openRegister() { document.getElementById("registerModal").style.display = "flex"; }
+        function closeModal() {
+            document.getElementById("loginModal").style.display = "none";
+            document.getElementById("registerModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>
